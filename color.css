@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 40px;
+  background-color: #f4f4f4;
+}
+
+#game {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 5px;
+  margin: 20px auto;
+  width: max-content;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background-color: white;
+  font-size: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #333;
+  cursor: pointer;
+}
+
+.cell.taken {
+  pointer-events: none;
+  color: #333;
+}
+
+#status {
+  margin-top: 20px;
+  font-size: 24px;
+}
+
+#restartBtn {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
